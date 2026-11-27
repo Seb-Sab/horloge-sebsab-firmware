@@ -14,6 +14,17 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.2.1 — beta — 2026-11-27 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Diagnostic de redémarrage pour comprendre les reboots fréquents (toute la
+flotte remontait "Software Watchdog" sans autre indice). Au check-in :
+tâche en cours juste avant le reboot, durée de fonctionnement, conso LED
+estimée (au moment du plantage + pic), mémoire libre mini / plus gros
+bloc, infos d'exception (exccause/epc1/excvaddr), et détection des vraies
+coupures d'alimentation (mémoire RTC perdue). Stocké en mémoire RTC, aucun
+changement EEPROM ni du mécanisme OTA. Historique côté dashboard
+(table reboot_events, migration_013).
+
 ## 105.2.0 — STABLE — 2026-11-08 — racine + stable/ + beta/, COMPRESSÉ (gzip)
 
 Promotion beta -> stable sur go explicite de l'utilisateur. Même code que
