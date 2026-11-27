@@ -14,6 +14,13 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.2.2 — beta — 2026-11-27 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Même fonction que 105.2.1 (remplacée le jour même), mémoire vérifiée :
+tampon du diagnostic hors de la pile pendant le HTTPS du check-in (1456 ->
+912 octets, mesuré -fstack-usage), garde-fou de longueur et repli si le
+realloc du tas échoue (JSON toujours refermé).
+
 ## 105.2.1 — beta — 2026-11-27 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Diagnostic de redémarrage pour comprendre les reboots fréquents (toute la
