@@ -14,6 +14,16 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.2.3 — beta — 2026-11-27 — beta/ uniquement, COMPRESSÉ (gzip)
+
+CORRECTIF des redémarrages en boucle de toute la flotte, identifiés grâce
+au diagnostic 105.2.1 (plantages watchdog pendant la tâche « liste des
+ports », 43/75 s après le boot) : la liste api-maree.fr (139 ports, 6352
+octets) dépassait la réservation de 6200 octets, la lecture échouait et
+était relancée toutes les 30 s. Liste chargée seulement si le capteur
+ADXL est présent (réservation libérée sinon), réserve portée à 7500 avec
+refus net au-delà, relances espacées de 30 s à 30 min.
+
 ## 105.2.2 — beta — 2026-11-27 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Même fonction que 105.2.1 (remplacée le jour même), mémoire vérifiée :
