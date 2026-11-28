@@ -14,6 +14,21 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.0 — STABLE — 2026-11-28 — racine + stable/ + beta/, COMPRESSÉ (gzip)
+
+Promotion beta -> stable sur demande explicite de l'utilisateur. Même code
+que 105.2.3, renuméroté x.y.0 (convention stable). Validé sur l'horloge
+beta 3ae122 pendant une nuit : plus de boucle de redémarrages (plusieurs
+heures de marche d'affilée au lieu d'un reboot toutes les ~50 s), OTA
+réussi même en pleine boucle. Regroupe depuis 105.2.0 :
+- diagnostic de redémarrage remonté au dashboard (tâche en cours, durée de
+  marche, conso LED estimée, mémoire, exception, coupures d'alimentation) ;
+- correctif des redémarrages en boucle de toute la flotte (liste des ports
+  de marée trop grosse pour sa réservation, relancée toutes les 30 s) : liste
+  chargée seulement avec le capteur ADXL, relances espacées.
+Reste connu : watchdog logiciel occasionnel pendant le check-in périodique
+(dans BearSSL), à suivre grâce au diagnostic.
+
 ## 105.2.3 — beta — 2026-11-27 — beta/ uniquement, COMPRESSÉ (gzip)
 
 CORRECTIF des redémarrages en boucle de toute la flotte, identifiés grâce
