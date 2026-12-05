@@ -14,6 +14,21 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.1 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Diagnostic WiFi et check-in (source df40b77). Stable/racine inchangés (105.3.0).
+- Correctif : après un échec WiFi au démarrage, "Enregistrer" dans le
+  portail redémarrait l'horloge en la faisant passer pour un double reset ->
+  portail direct, sans essayer les nouveaux identifiants.
+- Portail ouvert après un échec WiFi : nouvel essai automatique toutes les
+  3 min, redémarrage dès que le réseau revient (avant : bloquée à vie).
+- Cause de l'échec (réseau introuvable / mot de passe refusé / refus /
+  délai) et signal vu au scan : affichés dans le portail, remontés au
+  dashboard.
+- Check-in : signal WiFi, durées DNS/TLS/réponse, et phase exacte du
+  check-in en cas de plantage.
+Pas de changement EEPROM ni du mécanisme OTA. Non testé sur USB.
+
 ## 105.3.0 — STABLE — 2026-11-28 — racine + stable/ + beta/, COMPRESSÉ (gzip)
 
 Promotion beta -> stable sur demande explicite de l'utilisateur. Même code
