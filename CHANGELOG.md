@@ -14,6 +14,14 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.3 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Test de stabilité du check-in (source ab864bd). Stable/racine inchangés (105.3.0).
+- Horloges en beta : vérification de mise à jour + check-in toutes les
+  ~15 min (au lieu de 3 h), pour reproduire vite les plantages du check-in
+  périodique. Les horloges stables restent à 3 h.
+Même code que 105.3.2 sinon. Pas de changement EEPROM ni du mécanisme OTA.
+
 ## 105.3.2 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Correctif reboots en boucle des horloges AVEC capteur marées (source f44878b).
