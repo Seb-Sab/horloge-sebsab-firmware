@@ -14,6 +14,16 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.4 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Diagnostic du check-in corrigé (source 90825fe). Stable/racine inchangés (105.3.0).
+- Les durées TLS / attente de réponse et la phase exacte du check-in (en cas
+  de plantage) n'étaient jamais mesurées depuis 105.3.1 : la bibliothèque
+  HTTP travaillait sur une copie du client. Corrigé.
+- Portail : le message affiché quand la liste des ports ne se charge pas
+  explique qu'il faut ouvrir la page depuis le WiFi habituel (avec Internet).
+Même rythme beta (cycle ~15 min) que 105.3.3. Pas de changement EEPROM ni du mécanisme OTA.
+
 ## 105.3.3 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Test de stabilité du check-in (source ab864bd). Stable/racine inchangés (105.3.0).
