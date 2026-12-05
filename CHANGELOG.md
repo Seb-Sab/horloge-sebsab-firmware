@@ -14,6 +14,17 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.5 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Plantages (watchdog) du check-in périodique (source b7d9b2a). Stable/racine inchangés (105.3.0).
+- Tous les plantages beta de la journée tombaient pendant la poignée de main
+  TLS du check-in lancé depuis la boucle principale (jamais celui du
+  démarrage). Cause probable : pile de 4 Ko trop pleine (les tableaux des
+  transitions restaient réservés pendant le check-in). Pile de la boucle
+  principale : 1072 -> 80 octets.
+- Le check-in remonte la pile libre minimale depuis le démarrage (cont_free).
+Même rythme beta (cycle ~15 min). Pas de changement EEPROM ni du mécanisme OTA.
+
 ## 105.3.4 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Diagnostic du check-in corrigé (source 90825fe). Stable/racine inchangés (105.3.0).
