@@ -14,6 +14,17 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.2 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Correctif reboots en boucle des horloges AVEC capteur marées (source f44878b).
+Stable/racine inchangés (105.3.0).
+- L'horloge ne télécharge plus la liste des ports : liste (6,3 Ko) + session
+  HTTPS faisaient tomber la mémoire libre à ~5 Ko -> plantages répétés
+  pendant "liste des ports". Le portail la lit maintenant directement sur
+  le serveur Vercel (il faut que le téléphone/PC ait Internet).
+- 7,5 Ko de mémoire rendus, une connexion HTTPS de moins au démarrage.
+Pas de changement EEPROM ni du mécanisme OTA. Non testé sur USB.
+
 ## 105.3.1 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Diagnostic WiFi et check-in (source df40b77). Stable/racine inchangés (105.3.0).
