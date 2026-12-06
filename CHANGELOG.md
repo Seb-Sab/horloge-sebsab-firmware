@@ -14,6 +14,17 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.6 — beta — 2026-12-06 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Marge de pile (source 65ed4ea). Stable/racine inchangés (105.3.5).
+- 105.3.5 ne laissait que ~544 octets de pile libre : la mémoire utilisée
+  pendant le check-in passe de 960 à 256 octets, celle de la lecture des
+  marées de 912 à 512.
+- Les animations (transitions, aperçu du portail, affichage marée) gardent
+  leurs images en mémoire dynamique le temps de l'animation, plus sur la
+  pile. Si la mémoire manque : affichage direct, sans animation.
+Téléchargement OTA inchangé. Pas de changement EEPROM. Cycle beta ~15 min.
+
 ## 105.3.5 — STABLE — 2026-12-06 — racine + stable/ + beta/, COMPRESSÉ (gzip)
 
 Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
