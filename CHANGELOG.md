@@ -14,6 +14,23 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.5 — STABLE — 2026-12-06 — racine + stable/ + beta/, COMPRESSÉ (gzip)
+
+Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
+identique à la beta (md5 832b78915e01a78ab5826d61efcdca4d, source b7d9b2a).
+Validé sur l'horloge beta f59d5a : 9 h 20 et ~37 check-ins à 15 min sans
+aucun redémarrage (contre un plantage tous les 2-3 check-ins en 105.3.4).
+Regroupe depuis 105.3.0 :
+- fin des plantages (watchdog) au check-in périodique (pile de la boucle
+  principale 1072 -> 80 octets) ;
+- la liste des ports de marée est lue par le navigateur, plus par
+  l'horloge (fin des reboots en boucle des horloges à capteur) ;
+- WiFi : nouvel essai toutes les 3 min depuis le portail de secours, cause
+  de l'échec affichée, correctif du double reset après un « enregistrer » ;
+- diagnostic du check-in (phases, durées, signal WiFi, pile libre).
+Canal stable : vérification de mise à jour + check-in toutes les 3 h (+0-20
+min aléatoires), inchangé. Le cycle de ~15 min ne s'applique qu'au canal beta.
+
 ## 105.3.5 — beta — 2026-12-05 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Plantages (watchdog) du check-in périodique (source b7d9b2a). Stable/racine inchangés (105.3.0).
