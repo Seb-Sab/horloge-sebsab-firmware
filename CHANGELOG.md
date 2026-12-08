@@ -14,6 +14,18 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.7 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Transitions de Noël à l'essai (source 00d8be2, md5 gzip
+e3bf773bc8d5b07feb86b2ed9e200cad). Stable/racine inchangés (105.3.6).
+- 5 nouveaux modes de transition, choisissables dans le portail et
+  depuis le tableau de bord : 11 neige, 12 sapin, 13 traîneau,
+  14 guirlande, 15 paquet cadeau. Couleurs festives pendant l'effet,
+  heure finale dans la couleur réglée.
+- Hors du tirage « Aléatoire » tant que le choix des effets à garder
+  n'est pas fait.
+- Aucun changement EEPROM (même octet 144, plage 0-15 au lieu de 0-10).
+
 ## 105.3.6 — STABLE — 2026-12-08 — racine + stable/ + beta/, COMPRESSÉ (gzip)
 
 Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
