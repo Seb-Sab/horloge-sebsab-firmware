@@ -14,6 +14,16 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.9 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
+
+4 transitions de Noël de plus à l'essai (source f6ea593, md5 gzip 881cf952d5144da5bd0afad8ea4618e8).
+Stable/racine inchangés (105.3.6).
+- 15 bonhomme de neige (se construit puis fond), 16 flocon géant (pousse
+  puis éclate), 17 sucre d'orge (bande de rayures diagonales qui balaie
+  la grille), 18 feu de cheminée (flammes, puis l'heure en braises).
+- 11-14 (neige, sapin, boule, guirlande) gardées. Toujours hors tirage
+  aléatoire. Aucun changement EEPROM (plage du mode 0-18).
+
 ## 105.3.8 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Retours sur les transitions de Noël (source 4958f0b, md5 gzip d1f8ea73fdd694f08c4d553646aac187).
