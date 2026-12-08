@@ -14,6 +14,16 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.6 — STABLE — 2026-12-08 — racine + stable/ + beta/, COMPRESSÉ (gzip)
+
+Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
+identique à la beta (md5 3f486d2520cefa504838d232f932d6c3, source 65ed4ea).
+Validé sur l'horloge beta f59d5a : 54 h et ~200 check-ins à 15 min sans
+aucun redémarrage, pile libre minimale ~1,2 Ko (544 octets en 105.3.5).
+Flotte stable en 105.3.5 : aucun plantage en 48 h.
+Canal stable : vérification OTA + check-in toutes les 3 h (le cycle de
+15 min reste réservé au canal beta).
+
 ## 105.3.6 — beta — 2026-12-06 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Marge de pile (source 65ed4ea). Stable/racine inchangés (105.3.5).
