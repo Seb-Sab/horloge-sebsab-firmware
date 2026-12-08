@@ -14,6 +14,15 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.13 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Correctif de la période de Noël (source bae557f, md5 gzip 6aafd4cdf7a02111f82220ba06e808f2).
+Stable/racine inchangés (105.3.12).
+- Les horloges réglées sur « aucune animation » ne jouaient pas les
+  transitions de Noël : la boucle principale testait encore le réglage
+  (configAnimMode) au lieu du mode du jour (transitionModeNow()).
+  Constaté sur e0ffa (stable, 105.3.12, mode 0).
+
 ## 105.3.12 — STABLE — 2026-12-08 — racine + stable/ + beta/, COMPRESSÉ (gzip)
 
 Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
