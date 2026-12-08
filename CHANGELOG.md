@@ -14,6 +14,16 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.10 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Tête du Père Noël à l'essai (source 0f767b0, md5 gzip 9e76aaef2b7c6b0d77f60e669625c840).
+Stable/racine inchangés (105.3.6).
+- Gardés : 15 bonhomme de neige, 16 flocon géant, 17 sucre d'orge.
+- Feu de cheminée supprimé ; la valeur 18 devient la tête du Père Noël
+  (se dessine, clin d'oeil, « ho ho ho », descend par la cheminée en
+  laissant l'heure au-dessus de lui).
+- Modes de Noël : 11-18. Toujours hors tirage aléatoire.
+
 ## 105.3.9 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
 
 4 transitions de Noël de plus à l'essai (source f6ea593, md5 gzip 881cf952d5144da5bd0afad8ea4618e8).
