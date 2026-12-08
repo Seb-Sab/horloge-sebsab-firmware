@@ -14,6 +14,20 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.12 — STABLE — 2026-12-08 — racine + stable/ + beta/, COMPRESSÉ (gzip)
+
+Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
+identique à la beta (md5 5ce99f87bbf7f4f22d56fd5f3b27bd54, source 5989e0d).
+Vérifiée sur l'horloge beta f59d5a (OTA 105.3.12 propre, tas libre ~20 Ko),
+après une courte période seulement : version qui ne touche qu'aux
+transitions (aucun changement EEPROM, check-in ou OTA).
+- 8 transitions de Noël (11 neige, 12 sapin, 13 boule, 14 guirlande,
+  15 bonhomme de neige, 16 flocon géant, 17 feu de cheminée, 18 Père Noël).
+- Période de Noël automatique : du 1er décembre au 5 janvier, une
+  transition de Noël différente chaque jour, puis retour au mode choisi.
+Canal stable : vérification OTA + check-in toutes les 3 h (le cycle de
+15 min reste réservé au canal beta), vérifié dans le source avant promotion.
+
 ## 105.3.12 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Période de Noël automatique (source 5989e0d, md5 gzip 5ce99f87bbf7f4f22d56fd5f3b27bd54).
