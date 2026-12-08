@@ -14,6 +14,17 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.8 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Retours sur les transitions de Noël (source 4958f0b, md5 gzip d1f8ea73fdd694f08c4d553646aac187).
+Stable/racine inchangés (105.3.6).
+- Neige : flocons 2x plus lents.
+- Sapin : affiché 1 s de plus.
+- Traîneau et paquet cadeau supprimés.
+- Nouvelle « boule de Noël » (mode 13, ancienne valeur du traîneau) ;
+  la valeur 15 redevient invalide (-> « aucune » au chargement).
+- Modes de Noël : 11 neige, 12 sapin, 13 boule, 14 guirlande.
+
 ## 105.3.7 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Transitions de Noël à l'essai (source 00d8be2, md5 gzip
