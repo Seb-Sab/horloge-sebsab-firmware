@@ -14,6 +14,18 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.12 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Période de Noël automatique (source 5989e0d, md5 gzip 5ce99f87bbf7f4f22d56fd5f3b27bd54).
+Stable/racine inchangés (105.3.6).
+- Du 1er décembre au 5 janvier inclus, chaque horloge joue une transition
+  de Noël différente chaque jour (cycle des 8 effets 11-18 ; le 24 = feu
+  de cheminée, le 25 = Père Noël), quel que soit le réglage, y compris
+  « aucune ». Ensuite, retour automatique au mode choisi.
+- Rien n'est écrit en EEPROM ; nécessite une heure NTP valide.
+- Mention de la période de Noël sous le choix de transition du portail
+  (FR/EN/IT).
+
 ## 105.3.11 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Sucre d'orge supprimé, feu de cheminée remis à sa place (source d7962b8,
