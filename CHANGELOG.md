@@ -14,6 +14,14 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.11 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Sucre d'orge supprimé, feu de cheminée remis à sa place (source d7962b8,
+md5 gzip 24d655553d90bf1ca557dcb379b4186a). Stable/racine inchangés (105.3.6).
+- Modes de Noël : 11 neige, 12 sapin, 13 boule, 14 guirlande,
+  15 bonhomme de neige, 16 flocon géant, 17 feu de cheminée,
+  18 Père Noël. Toujours hors tirage aléatoire.
+
 ## 105.3.10 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Tête du Père Noël à l'essai (source 0f767b0, md5 gzip 9e76aaef2b7c6b0d77f60e669625c840).
