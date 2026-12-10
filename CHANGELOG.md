@@ -14,6 +14,17 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.16 — beta — 2026-12-10 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Transitions plus lumineuses (source 43fe0ca, md5 gzip 83ce8e020ca54d2c1889f1d9bc4f3420).
+Stable/racine inchangés (105.3.15).
+- Pendant une transition, la luminosité est doublée (plafonnée au
+  maximum), puis redescend progressivement (~0,3 s) à la luminosité
+  normale. S'applique aux transitions des 5 minutes et à l'aperçu du
+  portail, pas au Fondu (qui module déjà la luminosité).
+- Pas de limite de consommation (choix utilisateur) : surveiller les
+  redémarrages (led_ma_peak, reboot_events) sur le tableau de bord.
+
 ## 105.3.15 — STABLE — 2026-12-10 — racine + stable/ + beta/, COMPRESSÉ (gzip)
 
 Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
