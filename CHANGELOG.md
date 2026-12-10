@@ -14,6 +14,19 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.15 — beta — 2026-12-10 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Transitions parfois perdues (source aab3272, md5 gzip 26c871feb35c4c79a90690f27ad3f913).
+Stable/racine inchangés (105.3.13). Contient aussi la 105.3.14 (2 WiFi).
+- La boucle ne lançait la transition que si elle passait pile sur la
+  seconde :00 d'une minute multiple de 5 ; un tour de boucle de plus d'une
+  seconde (synchro NTP, check-in, mise à jour) la sautait parfois et la
+  nouvelle heure s'affichait sans transition (défaut ancien, vu sur
+  f59d5a : rien à 6 h 20, neige à 6 h 25). Déclenchement maintenant sur le
+  changement de créneau de 5 minutes.
+- Effet de bord voulu : en sortie de mode nuit, la première heure
+  affichée arrive avec une transition.
+
 ## 105.3.14 — beta — 2026-12-10 — beta/ uniquement, COMPRESSÉ (gzip)
 
 2 réseaux WiFi mémorisés (source 747f15b, md5 gzip cd72e47066123a40cf6d683455cca45c).
