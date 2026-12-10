@@ -14,6 +14,16 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.15 — STABLE — 2026-12-10 — racine + stable/ + beta/, COMPRESSÉ (gzip)
+
+Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
+identique à la beta (md5 26c871feb35c4c79a90690f27ad3f913, source aab3272).
+Comprend la 105.3.14 (2 réseaux WiFi mémorisés, EEPROM 280 -> 377, ajout
+pur) et le correctif des transitions perdues. Double WiFi validé par
+l'utilisateur sur les horloges beta ; f59d5a en ligne en 105.3.15.
+Canal stable : vérification OTA + check-in toutes les 3 h (le cycle de
+15 min reste réservé au canal beta), vérifié dans le source avant promotion.
+
 ## 105.3.15 — beta — 2026-12-10 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Transitions parfois perdues (source aab3272, md5 gzip 26c871feb35c4c79a90690f27ad3f913).
