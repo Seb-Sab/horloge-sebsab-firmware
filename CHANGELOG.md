@@ -14,6 +14,24 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.14 — beta — 2026-12-10 — beta/ uniquement, COMPRESSÉ (gzip)
+
+2 réseaux WiFi mémorisés (source 747f15b, md5 gzip cd72e47066123a40cf6d683455cca45c).
+Stable/racine inchangés (105.3.13). Publiée en beta SANS test USB
+préalable, à la demande de l'utilisateur (horloges beta accessibles).
+- Au démarrage : avec 2 réseaux mémorisés, scan puis connexion au réseau
+  mémorisé visible le plus fort (aucun visible -> le dernier qui a marché
+  d'abord, puis l'autre). Avec un seul réseau : comportement inchangé
+  (pas de scan).
+- Portail : un réseau saisi va dans l'emplacement du même nom, sinon dans
+  un emplacement vide, sinon remplace celui qui N'A PAS servi à la
+  dernière connexion réussie. Pas d'interface de gestion.
+- EEPROM 280 -> 377 octets, ajout pur : 280-311 SSID 2, 312-375 mot de
+  passe 2, 376 dernier emplacement utilisé. Horloges existantes : leur
+  réseau reste dans l'emplacement 1.
+- Retour à une version antérieure : l'emplacement 1 est conservé, le
+  2e réseau est perdu (le firmware plus ancien ne réécrit que 280 octets).
+
 ## 105.3.13 — STABLE — 2026-12-10 — racine + stable/ + beta/, COMPRESSÉ (gzip)
 
 Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
