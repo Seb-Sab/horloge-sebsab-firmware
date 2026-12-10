@@ -14,6 +14,20 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.17 — beta — 2026-12-10 — beta/ uniquement, COMPRESSÉ (gzip)
+
+Boost réservé aux transitions spéciales + anniversaire prioritaire
+(source 36ab383, md5 gzip b17ca1e4d82a2b49321128248a21a799). Stable/racine inchangés (105.3.15).
+- Le boost de luminosité (x2, plafonné) de la 105.3.16 ne s'applique plus
+  qu'aux transitions de Noël (11-18). L'animation d'anniversaire était
+  déjà jouée à luminosité maximale.
+- Anniversaire : déclenché une fois par heure dans les 5 premières minutes
+  (avant : seulement si la boucle passait pile sur hh:00:00, même défaut
+  que les transitions corrigé en 105.3.15).
+- Anniversaire prioritaire : l'heure s'affiche ensuite sans transition ;
+  en période de Noël, une transition de Noël jouée juste après masquait
+  l'anniversaire.
+
 ## 105.3.16 — beta — 2026-12-10 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Transitions plus lumineuses (source 43fe0ca, md5 gzip 83ce8e020ca54d2c1889f1d9bc4f3420).
