@@ -14,6 +14,17 @@ Aucune version antérieure à v68 n'a de canal — le mécanisme stable/beta
 n'existe pas avant (une seule diffusion possible, implicitement
 "stable"). Pas d'historique rétroactif pour ces versions-là.
 
+## 105.3.13 — STABLE — 2026-12-10 — racine + stable/ + beta/, COMPRESSÉ (gzip)
+
+Promotion beta -> stable sur demande explicite de l'utilisateur, binaire
+identique à la beta (md5 6aafd4cdf7a02111f82220ba06e808f2, source bae557f).
+Validée sur les 2 horloges beta (e0ffa réglée sur « aucune » -- le cas du
+bug -- et f59d5a) : en ligne, tas libre ~20 Ko, aucun plantage.
+- Correctif : la période de Noël s'applique aussi aux horloges réglées
+  sur « aucune animation ».
+Canal stable : vérification OTA + check-in toutes les 3 h (le cycle de
+15 min reste réservé au canal beta), vérifié dans le source avant promotion.
+
 ## 105.3.13 — beta — 2026-12-08 — beta/ uniquement, COMPRESSÉ (gzip)
 
 Correctif de la période de Noël (source bae557f, md5 gzip 6aafd4cdf7a02111f82220ba06e808f2).
